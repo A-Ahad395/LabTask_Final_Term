@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "1010851644212",
+    "firebase_url": "https://studentauthapp-8e052-default-rtdb.firebaseio.com",
+    "project_id": "studentauthapp-8e052",
+    "storage_bucket": "studentauthapp-8e052.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1010851644212:android:dc9395e361f86ffda69b61",
+        "android_client_info": {
+          "package_name": "com.university.studentauth"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBwfRtF2Ni9vbzjFmDUReTaMaVFLLXzKb0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

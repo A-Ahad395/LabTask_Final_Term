@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "180502992023",
+    "project_id": "studentcoursemanager-64a5a",
+    "storage_bucket": "studentcoursemanager-64a5a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:180502992023:android:76c4e22f6513f606e305d2",
+        "android_client_info": {
+          "package_name": "com.university.studentcoursemanager"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBHzzi5zK75Kyo417et2fxE9iSc4317zZA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
